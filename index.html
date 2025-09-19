@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" style="overflow:hidden;height:100%">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/aja-logo.svg" type="image/svg+xml" />
+    <link rel="icon" href="/aja-logo.ico" sizes="any" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+    <style>
+      /* Disable native scrolling and hide scrollbars immediately (before app JS loads) */
+      html, body { margin: 0; height: 100%; overflow: hidden; }
+      body { -ms-overflow-style: none; scrollbar-width: none; }
+      /* Hide any WebKit scrollbars globally to avoid flash */
+      *::-webkit-scrollbar { width: 0 !important; height: 0 !important; display: none !important; }
+    </style>
+    <title>AJA</title>
+  </head>
+  <body style="overflow:hidden;height:100%;-ms-overflow-style:none;scrollbar-width:none;margin:0">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
